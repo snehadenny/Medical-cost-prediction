@@ -1,145 +1,248 @@
-# 🏥 Medical Insurance Cost Predictor nest cyber campus
-
-A simple Flask web app that predicts the medical insurance cost for an individual based on their personal details using a **Linear Regression** model trained on the classic `insurance.csv` dataset.
-
-![License](https://img.shields.io/badge/license-MIT-green)
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
-![Model](https://img.shields.io/badge/Model-Linear%20Regression-yellow)
+![Flask](https://img.shields.io/badge/Framework-Flask-black)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
+![Scikit-Learn](https://img.shields.io/badge/Library-Scikit--Learn-yellow)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+# 🏥 Medical Insurance Cost Prediction System
+
+An AI-powered medical insurance cost prediction web application built using Flask and Machine Learning.  
+The system predicts estimated insurance charges for individuals based on personal and health-related information such as age, BMI, smoking habits, region, and number of dependents.
+
+The project uses a Linear Regression model trained on real-world insurance datasets to provide fast and accurate insurance cost estimation through a lightweight web interface.
 
 ---
 
-## 📌 Features
+# 🚀 Key Features
 
-- Predicts medical insurance charges in real-time
-- Uses Linear Regression from Scikit-learn
-- Trained on real-world dataset from Kaggle
-- Web-based frontend using Flask and HTML
-- Lightweight and easy to run locally
-
----
-
-## 🚀 Demo
-
-> Input personal details like age, BMI, region, and smoking status.  
-> Get an instant prediction for expected insurance cost.
-
-![App Screenshot](assets/demo.png) <!-- Replace with your screenshot path -->
+- 🧠 Machine Learning-based insurance prediction
+- ⚡ Real-time cost estimation
+- 🌐 Flask-powered web application
+- 📊 Linear Regression prediction model
+- 🩺 Health & lifestyle factor analysis
+- 📈 Trained using real-world insurance dataset
+- 💻 Simple and responsive frontend
+- 🔄 Dynamic prediction generation
 
 ---
 
-## 🧠 Technologies Used
+# 📸 Application Preview
 
-| Area         | Tools / Libraries              |
-|--------------|-------------------------------|
-| Language     | Python 3.10                    |
-| ML Model     | Scikit-learn (LinearRegression)|
-| Web Framework| Flask                          |
-| UI           | HTML + Jinja2                  |
-| Data         | Pandas, NumPy, insurance.csv   |
-| Deployment   | Localhost / Vercel / Railway   |
+<p align="center">
+  <img src="./assets/demo.png" width="85%"/>
+</p>
 
 ---
 
-## 🧪 Dataset
+# 🧠 Project Overview
 
-- **Name:** Medical Cost Personal Dataset  
-- **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/mirichoi0218/insurance)  
-- **Fields:**
-  - `age`: Age of the primary beneficiary
-  - `sex`: Insurance contractor gender (`male`, `female`)
-  - `bmi`: Body mass index
-  - `children`: Number of children covered by health insurance
-  - `smoker`: Smoking status (`yes`, `no`)
-  - `region`: Residential area in the US
-  - `charges`: Target value (medical cost)
+The Medical Insurance Cost Prediction System helps estimate medical insurance charges based on user-provided details.
 
----
+The application collects information such as:
+- Age
+- BMI
+- Smoking status
+- Gender
+- Region
+- Number of children
 
-## 📁 Project Structure
-
-insurance-predictor/
-
-├── app.py # Flask server
-
-├── train.py # Model training script
-
-├── insurance.csv # Training dataset
-
-├── insurance_model.pkl # Saved ML model
-
-├── templates/
-
-│ └── index.html # Frontend HTML
-
-└── README.md # Project documentation
+The trained Machine Learning model analyzes these factors and predicts an estimated insurance cost instantly through the Flask web application.
 
 ---
 
-## ⚙️ How to Run Locally
+# ⚙️ How It Works
 
-### 1. Clone the Repo
+1. User enters personal and health-related details
+2. Flask backend receives user input
+3. Input data is preprocessed
+4. Trained Linear Regression model performs prediction
+5. Estimated insurance cost is generated
+6. Result is displayed instantly on the web interface
+
+---
+
+# 🛠 Technology Stack
+
+## Programming Language
+- Python 3.10
+
+## Machine Learning
+- Scikit-learn
+- Linear Regression
+
+## Backend
+- Flask
+
+## Frontend
+- HTML
+- CSS
+- Jinja2 Templates
+
+## Data Processing
+- Pandas
+- NumPy
+
+---
+
+# 📊 Machine Learning Model
+
+The project uses a **Linear Regression** model trained using the Medical Cost Personal Dataset.
+
+## Input Features
+- Age
+- Gender
+- BMI
+- Number of Children
+- Smoking Status
+- Region
+
+## Output
+- Predicted Medical Insurance Cost
+
+---
+
+# 🧪 Dataset Information
+
+## Dataset Name
+Medical Cost Personal Dataset
+
+## Source
+Kaggle Insurance Dataset
+
+## Dataset Attributes
+
+| Feature | Description |
+|----------|-------------|
+| age | Age of beneficiary |
+| sex | Gender |
+| bmi | Body Mass Index |
+| children | Number of dependents |
+| smoker | Smoking status |
+| region | Residential area |
+| charges | Medical insurance charges |
+
+---
+
+# 📂 Project Structure
+
 ```bash
-git https://github.com/IamThejus/Medical-Insurance-Cost-Prediction.git
+Medical-Insurance-Cost-Prediction/
+│
+├── app.py                     # Flask Application
+├── train.py                   # ML Model Training Script
+├── insurance.csv              # Dataset
+├── insurance_model.pkl        # Saved Trained Model
+├── templates/
+│   └── index.html             # Frontend Interface
+├── assets/
+│   └── demo.png               # Application Screenshot
+└── README.md
+```
+
+---
+
+# 🛠 Installation & Setup
+
+## Step 1 — Clone Repository
+
+```bash
+git clone https://github.com/snehadenny/Medical-Insurance-Cost-Prediction.git
+
 cd Medical-Insurance-Cost-Prediction
 ```
-2. Create Virtual Environment
-```
+
+---
+
+## Step 2 — Create Virtual Environment
+
+### Windows
+
+```bash
 python -m venv venv
-source venv/bin/activate   # on Unix/macOS
-venv\Scripts\activate      # on Windows
+
+venv\Scripts\activate
 ```
-3. Install Requirements
+
+### Linux / macOS
+
+```bash
+python3 -m venv venv
+
+source venv/bin/activate
 ```
+
+---
+
+## Step 3 — Install Dependencies
+
+```bash
 pip install -r requirements.txt
 ```
-4. Train the Model
-```
+
+---
+
+## Step 4 — Train the Model
+
+```bash
 python train.py
 ```
-5. Run the App
-```
+
+---
+
+## Step 5 — Run Flask Application
+
+```bash
 python app.py
 ```
 
-🌐 Live Deployment
-Coming soon on Vercel or Railway!
+---
 
-✅ To Do
+## Step 6 — Open Application
 
-* Train & test a baseline model
-* Build a working Flask app
-* Add model performance metrics
-* Improve frontend UI
-* Deploy online
+Visit:
 
-📄 License
+```bash
+http://127.0.0.1:5000
+```
+
+---
+
+# 📈 Prediction Workflow
+
+```text
+User Input
+    ↓
+Flask Backend
+    ↓
+Data Preprocessing
+    ↓
+Linear Regression Model
+    ↓
+Insurance Cost Prediction
+    ↓
+Result Display
+```
+
+---
+
+# 🚀 Future Improvements
+
+- Advanced ML algorithms
+- Improved UI/UX
+- Cloud deployment
+- User authentication system
+- Insurance report generation
+- Model accuracy optimization
+- API integration support
+
+---
+
+# 👨‍💻 Contributor
+
+- Sneha Denny
+
+---
+
+# 📜 License
 
 This project is licensed under the MIT License.
-
-
-
-🙋‍♂️ Author
-
-
-Thejus Asokan
-* LinkedIn
-* GitHub
-
-
----
-🙌 Acknowledgements
-* Kaggle - Insurance Dataset
-* Scikit-learn
-* Flask
----
-
-
-
-### ✅ Optional Additions:
-- Add a `requirements.txt` file like:
-```txt
-Flask
-joblib
-pandas
-scikit-learn
-```
